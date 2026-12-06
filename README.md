@@ -6,6 +6,10 @@ Aplicação Python que consome a API OpenSearch da Sisfrete, expondo funcionalid
 
 ---
 
+## Status e demonstração
+
+Projeto desenvolvido em equipe no hackathon Unimar Tech Summit 2026 (1º lugar). O cliente Python e a interface Streamlit são separados do [frontend web](https://github.com/jaojogadez/sisfrete-frontend), que utiliza dados simulados. A integração entre ambos não foi concluída. O acesso aos dados reais depende de autorização e credenciais válidas.
+
 ## 📋 O que é
 
 Um **backend/cliente** que:
@@ -61,8 +65,8 @@ Ideal para:
 
 ```bash
 # Clone o repositório
-git clone https://github.com/jaojogadez/sisfrete.git
-cd sisfrete
+git clone https://github.com/jaojogadez/sisfrete-backend.git
+cd sisfrete-backend
 
 # Ambiente virtual (recomendado)
 python -m venv venv
@@ -72,8 +76,7 @@ source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 
 # Configuração
-cp .env.example .env
-# Edite .env com suas credenciais
+# Crie um arquivo .env na raiz e configure as variáveis descritas abaixo.
 ```
 
 ### Uso como Cliente
@@ -116,7 +119,6 @@ sisfrete/
 ├── tema.py                  # Estilos e formatação
 ├── .streamlit/config.toml   # Config Streamlit
 ├── requirements.txt         # Dependências
-├── .env.example             # Template de credenciais
 └── README.md               # Este arquivo
 ```
 
